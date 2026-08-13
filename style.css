@@ -1,0 +1,155 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+body {
+    min-height: 100vh;
+    background: hsl(217, 54%, 11%);
+    font-family: "Outfit", sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 350px;
+    background: hsl(216, 50%, 16%);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.card__images {
+    position: relative;
+    cursor: pointer;
+}
+
+.card__images > img {
+    border-radius: 10px;
+}
+
+.card__images-layer {
+    position: absolute;
+    inset: 0;
+
+    background: hsla(178, 100%, 50%, .5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    transition: .3s ease;
+
+    border-radius: 10px;
+}
+
+.card__images:hover .card__images-layer {
+    opacity: 1;
+}
+
+.card__title {
+    margin-top: 24px;
+    color: white;
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.card__title:hover {
+    color: hsl(178, 100%, 50%);
+}
+
+.card__description {
+    margin-top: 16px;
+    color: hsl(215, 51%, 70%);
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.card__time {
+    margin-top: 24px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-bottom: 24px;
+    border-bottom: 1px solid hsl(215, 32%, 27%);
+}
+
+.card__time-left,
+.card__time-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card__time-left span {
+    color: hsl(178, 100%, 50%);
+    font-weight: 600;
+}
+
+.card__time-right span {
+    color: hsl(215, 51%, 70%);
+}
+
+.card__creator {
+    margin-top: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.card__creator img {
+    width: 36px;
+    border: 1px solid white;
+    border-radius: 50%;
+}
+
+.card__creator p {
+    color: hsl(215, 51%, 70%);
+}
+
+.card__creator span {
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.card__creator span:hover {
+    color: hsl(178, 100%, 50%);
+}
+
+.attribution {
+    margin-top: 30px;
+    color: white;
+    font-size: 13px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(178, 100%, 50%);
+    text-decoration: none;
+}
+
+.attribution a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 400px) {
+    .card {
+        width: 90%;
+    }
+}
