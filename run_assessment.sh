@@ -2,8 +2,11 @@
 #!/bin/sh
 # Exit script on error
 set -e
- 
- 
+
+# Resolve project files relative to this script, regardless of the caller's cwd.
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+cd "$SCRIPT_DIR"
+
 # Read the first line starting with https from submit.txt
 USER_LINK_SUBMISSION=$(grep -m 1 '^http' submit.txt)
  
