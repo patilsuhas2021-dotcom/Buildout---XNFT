@@ -1,1 +1,0 @@
-https://buildout-xnft.vercel.app/
