@@ -1,0 +1,244 @@
+{
+  "browserName": "electron",
+  "browserPath": "",
+  "browserVersion": "118.0.5993.159",
+  "config": {
+    "projectRoot": "C:\\Users\\subas\\OneDrive\\Documents\\workspace\\patilsuhas2021-ME_FE_XNFT_PREVIEW_CARD\\assessment",
+    "projectName": "assessment",
+    "configFile": "cypress.config.js",
+    "isTextTerminal": true,
+    "animationDistanceThreshold": 5,
+    "arch": "x64",
+    "baseUrl": null,
+    "blockHosts": null,
+    "chromeWebSecurity": true,
+    "clientCertificates": [],
+    "defaultBrowser": null,
+    "defaultCommandTimeout": 4000,
+    "downloadsFolder": "C:\\Users\\subas\\OneDrive\\Documents\\workspace\\patilsuhas2021-ME_FE_XNFT_PREVIEW_CARD\\assessment\\cypress\\downloads",
+    "env": {},
+    "execTimeout": 60000,
+    "experimentalCspAllowList": false,
+    "experimentalFetchPolyfill": false,
+    "experimentalInteractiveRunEvents": false,
+    "experimentalRunAllSpecs": false,
+    "experimentalMemoryManagement": false,
+    "experimentalModifyObstructiveThirdPartyCode": false,
+    "experimentalSkipDomainInjection": null,
+    "experimentalJustInTimeCompile": false,
+    "experimentalOriginDependencies": false,
+    "experimentalSourceRewriting": false,
+    "experimentalSingleTabRunMode": false,
+    "experimentalStudio": false,
+    "experimentalWebKitSupport": false,
+    "fileServerFolder": "C:\\Users\\subas\\OneDrive\\Documents\\workspace\\patilsuhas2021-ME_FE_XNFT_PREVIEW_CARD\\assessment",
+    "fixturesFolder": "C:\\Users\\subas\\OneDrive\\Documents\\workspace\\patilsuhas2021-ME_FE_XNFT_PREVIEW_CARD\\assessment\\cypress\\fixtures",
+    "excludeSpecPattern": "*.hot-update.js",
+    "includeShadowDom": false,
+    "keystrokeDelay": 0,
+    "modifyObstructiveCode": true,
+    "numTestsKeptInMemory": 0,
+    "platform": "win32",
+    "pageLoadTimeout": 60000,
+    "port": 59232,
+    "projectId": null,
+    "redirectionLimit": 20,
+    "reporter": "spec",
+    "reporterOptions": null,
+    "requestTimeout": 5000,
+    "resolvedNodePath": "C:\\Program Files\\nodejs\\node.exe",
+    "resolvedNodeVersion": "24.19.0",
+    "responseTimeout": 30000,
+    "retries": {
+      "runMode": 0,
+      "openMode": 0
+    },
+    "screenshotOnRunFailure": true,
+    "screenshotsFolder": "C:\\Users\\subas\\OneDrive\\Documents\\workspace\\patilsuhas2021-ME_FE_XNFT_PREVIEW_CARD\\assessment\\cypress\\screenshots",
+    "slowTestThreshold": 10000,
+    "scrollBehavior": "top",
+    "supportFile": "C:\\Users\\subas\\OneDrive\\Documents\\workspace\\patilsuhas2021-ME_FE_XNFT_PREVIEW_CARD\\assessment\\cypress\\support\\e2e.js",
+    "taskTimeout": 60000,
+    "testIsolation": true,
+    "trashAssetsBeforeRuns": true,
+    "userAgent": null,
+    "video": false,
+    "videoCompression": false,
+    "videosFolder": "C:\\Users\\subas\\OneDrive\\Documents\\workspace\\patilsuhas2021-ME_FE_XNFT_PREVIEW_CARD\\assessment\\cypress\\videos",
+    "viewportHeight": 660,
+    "viewportWidth": 1000,
+    "waitForAnimations": true,
+    "watchForFileChanges": false,
+    "specPattern": "cypress/e2e/**/*.cy.{js,jsx,ts,tsx}",
+    "browsers": [
+      {
+        "channel": "stable",
+        "displayName": "Chrome",
+        "family": "chromium",
+        "majorVersion": "150",
+        "name": "chrome",
+        "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+        "version": "150.0.7871.187"
+      },
+      {
+        "channel": "stable",
+        "displayName": "Edge",
+        "family": "chromium",
+        "majorVersion": "150",
+        "name": "edge",
+        "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "version": "150.0.4078.105"
+      },
+      {
+        "channel": "stable",
+        "displayName": "Electron",
+        "family": "chromium",
+        "majorVersion": 118,
+        "name": "electron",
+        "path": "",
+        "version": "118.0.5993.159"
+      }
+    ],
+    "cypressBinaryRoot": "C:\\Users\\subas\\AppData\\Local\\Cypress\\Cache\\13.17.0\\Cypress\\resources\\app",
+    "hosts": null,
+    "isInteractive": true,
+    "version": "13.17.0",
+    "testingType": "e2e",
+    "browser": null,
+    "cypressInternalEnv": "production"
+  },
+  "cypressVersion": "13.17.0",
+  "endedTestsAt": "2026-08-20T09:10:51.930Z",
+  "osName": "win32",
+  "osVersion": "10.0.26200",
+  "runs": [
+    {
+      "error": null,
+      "reporter": "spec",
+      "reporterStats": {
+        "suites": 1,
+        "tests": 6,
+        "passes": 6,
+        "pending": 0,
+        "failures": 0,
+        "start": "2026-08-20T09:10:45.206Z",
+        "end": "2026-08-20T09:10:51.934Z",
+        "duration": 6728
+      },
+      "screenshots": [],
+      "spec": {
+        "absolute": "C:/Users/subas/OneDrive/Documents/workspace/patilsuhas2021-ME_FE_XNFT_PREVIEW_CARD/assessment/cypress/e2e/spec.cy.js",
+        "fileExtension": ".js",
+        "fileName": "spec",
+        "name": "spec.cy.js",
+        "relative": "cypress\\e2e\\spec.cy.js"
+      },
+      "stats": {
+        "duration": 6733,
+        "endedAt": "2026-08-20T09:10:51.930Z",
+        "failures": 0,
+        "passes": 6,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-08-20T09:10:45.197Z",
+        "suites": 1,
+        "tests": 6
+      },
+      "tests": [
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 1084,
+          "state": "passed",
+          "title": [
+            "XNFT-Preview-Card-Component",
+            "should load the page and display the main elements"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 593,
+          "state": "passed",
+          "title": [
+            "XNFT-Preview-Card-Component",
+            "should display correct content in the main card elements"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 891,
+          "state": "passed",
+          "title": [
+            "XNFT-Preview-Card-Component",
+            "should display correct Ethereum value and time left"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 838,
+          "state": "passed",
+          "title": [
+            "XNFT-Preview-Card-Component",
+            "should display correct creator information"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 357,
+          "state": "passed",
+          "title": [
+            "XNFT-Preview-Card-Component",
+            "should have working footer links"
+          ]
+        },
+        {
+          "attempts": [
+            {
+              "state": "passed"
+            }
+          ],
+          "displayError": null,
+          "duration": 358,
+          "state": "passed",
+          "title": [
+            "XNFT-Preview-Card-Component",
+            "should use the correct font family"
+          ]
+        }
+      ],
+      "video": null
+    }
+  ],
+  "startedTestsAt": "2026-08-20T09:10:45.197Z",
+  "totalDuration": 6733,
+  "totalFailed": 0,
+  "totalPassed": 6,
+  "totalPending": 0,
+  "totalSkipped": 0,
+  "totalSuites": 1,
+  "totalTests": 6
+}
